@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Premium Enterprise SaaS Palette - OKLCH */
+  --background: 0.99 0.002 260;
+  --foreground: 0.12 0.03 260;
+  
+  --card: 1 0 0;
+  --card-foreground: 0.12 0.03 260;
+  
+  --popover: 1 0 0;
+  --popover-foreground: 0.12 0.03 260;
+  
+  /* Primary: Deep Royal Blue (#2563eb) */
+  --primary: 0.55 0.2 260;
+  --primary-foreground: 0.99 0 0;
+  
+  /* Secondary: Elegant Slate */
+  --secondary: 0.97 0.01 260;
+  --secondary-foreground: 0.3 0.03 260;
+  
+  --muted: 0.97 0.01 260;
+  --muted-foreground: 0.5 0.02 260;
+  
+  --accent: 0.97 0.01 260;
+  --accent-foreground: 0.12 0.03 260;
+  
+  /* Destructive: Sophisticated Crimson */
+  --destructive: 0.58 0.18 15;
+  --destructive-foreground: 0.99 0 0;
+  
+  /* Borders & Inputs: Subtle & Clean */
+  --border: 0.93 0.01 260;
+  --input: 0.93 0.01 260;
+  --ring: 0.55 0.2 260;
+  
+  /* Data Visualization: Vibrant but Harmoneous */
+  --chart-1: 0.55 0.2 260;
+  --chart-2: 0.5 0.18 180;
+  --chart-3: 0.75 0.15 80;
+  --chart-4: 0.58 0.18 15;
+  --chart-5: 0.6 0.18 300;
+
+  --radius: 1.25rem;
+  
+  /* Sidebar: Midnight Navy (#020617) */
+  --sidebar: 0.08 0.04 260;
+  --sidebar-foreground: 0.96 0.01 260;
+  --sidebar-primary: 0.55 0.2 260;
+  --sidebar-primary-foreground: 1 0 0;
+  --sidebar-accent: 1 0 0 / 0.06;
+  --sidebar-accent-foreground: 1 0 0;
+  --sidebar-border: 1 0 0 / 0.04;
+  --sidebar-ring: 0.55 0.2 260;
+
+  /* Refined Status Colors */
+  --warning: 0.8 0.15 80;
+  --warning-foreground: 0.3 0.08 80;
+  --success: 0.55 0.18 160;
+  --success-foreground: 0.98 0.02 160;
+}
+
+.dark {
+  --background: 0.12 0.01 260;
+  --foreground: 0.98 0.01 260;
+  
+  --card: 0.15 0.02 260;
+  --card-foreground: 0.98 0.01 260;
+  
+  --popover: 0.15 0.02 260;
+  --popover-foreground: 0.98 0.01 260;
+  
+  --primary: 0.68 0.18 255;
+  --primary-foreground: 0.12 0.01 260;
+  
+  --secondary: 0.22 0.02 260;
+  --secondary-foreground: 0.98 0.01 260;
+  
+  --muted: 0.22 0.02 260;
+  --muted-foreground: 0.65 0.02 260;
+  
+  --accent: 0.22 0.02 260;
+  --accent-foreground: 0.98 0.01 260;
+  
+  --destructive: 0.55 0.18 15;
+  --destructive-foreground: 0.99 0 0;
+  
+  --border: 0.28 0.02 260;
+  --input: 0.28 0.02 260;
+  --ring: 0.68 0.18 255;
+  
+  --sidebar: 0.1 0.01 260;
+  --sidebar-foreground: 0.98 0.01 260;
+  --sidebar-primary: 0.68 0.18 255;
+  --sidebar-primary-foreground: 1 0 0;
+  --sidebar-accent: 1 0 0 / 0.1;
+  --sidebar-accent-foreground: 1 0 0;
+  --sidebar-border: 1 0 0 / 0.15;
+  --sidebar-ring: 0.68 0.18 255;
+
+  --success: 0.68 0.16 160;
+  --success-foreground: 0.12 0.01 260;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-feature-settings: "cv11", "ss01", "cv01", "cv02", "cv03", "cv04";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    letter-spacing: -0.011em;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold tracking-tight;
+  }
+}
+
+@layer components {
+  .sidebar-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.4) transparent;
+  }
+  .sidebar-scrollbar::-webkit-scrollbar {
+    width: 2px;
+  }
+  .sidebar-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .sidebar-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: 10px;
+  }
+  .sidebar-scrollbar:hover::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.8);
+  }
+}
